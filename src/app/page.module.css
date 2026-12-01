@@ -1,0 +1,95 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 96px;
+  background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
+}
+
+.hero img {
+  max-width: 460px;
+  height: auto;
+}
+
+.stats {
+  padding: 96px;
+  text-align: center;
+  background: var(--white);
+}
+
+.statRow {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 96px;
+  margin: 40px 0;
+}
+
+.stat {
+  max-width: 240px;
+}
+
+.bigNumber {
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 800;
+}
+
+.steps {
+  padding: 96px;
+  text-align: center;
+}
+
+.stepRow {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 48px;
+  margin-top: 48px;
+}
+
+.step {
+  max-width: 280px;
+}
+
+.stepNumber {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  border-radius: 50%;
+  background: var(--night);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.app {
+  padding: 96px;
+  background: var(--white);
+  text-align: center;
+}
+
+.appRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 64px;
+}
+
+.appText {
+  max-width: 240px;
+  text-align: left;
+}
+
+.appRow img {
+  max-width: 360px;
+  height: auto;
+}
+
+.cta {
+  padding: 96px;
+  background: var(--night);
+  color: var(--white);
+}

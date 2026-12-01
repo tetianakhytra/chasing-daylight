@@ -1,15 +1,97 @@
+
+
+import Image from 'next/image';
 import Button from '@/components/Button';
+import styles from './page.module.css';
 
 export default function Home() {
   return (
     <>
-      <section style={{ padding: '96px' }}>
-        <h1>Headline from Figma</h1>
-        <p className="lead">Lead text from Figma.</p>
-        <Button href="/book-a-demo">Book a demo</Button>
+      <section className={styles.hero}>
+        <div>
+          <h1>Make a break part of the workday.</h1>
+          <p className="lead">
+            A team campaign in the Easymove app where every minute outside lifts
+            the whole team. Easy to start. Easy to run.
+          </p>
+          <Button href="/book-a-demo">Book a demo</Button>
+        </div>
+        <Image
+          src="/images/hero-phone.png"
+          alt="The Chasing Daylight home screen in the Easymove app"
+          width={460}
+          height={549}
+          quality={100}
+          priority
+        />
       </section>
-      <section id="how-it-works" style={{ padding: '96px' }}>
-        <h2>How it works</h2>
+
+      <section className={styles.stats}>
+        <h2>Small breaks. Simple reasons</h2>
+        <div className={styles.statRow}>
+          <div className={styles.stat}>
+            <p className={styles.bigNumber}>5–10 min</p>
+            <p>per micro-activity</p>
+          </div>
+          <div className={styles.stat}>
+            <p className={styles.bigNumber}>1 hour</p>
+            <p>of daylight is recommended in autumn and winter</p>
+          </div>
+          <div className={styles.stat}>
+            <p className={styles.bigNumber}>+46 min</p>
+            <p>more sleep at night for office workers with windows</p>
+          </div>
+        </div>
+        <p>Sources: Sundhed.dk 2026, Northwestern Medicine research with 49 people</p>
+      </section>
+
+      <section id="how-it-works" className={styles.steps}>
+        <h2>Three steps to a lighter day</h2>
+        <div className={styles.stepRow}>
+          <div className={styles.step}>
+            <span className={styles.stepNumber}>1</span>
+            <h3>Invite your team</h3>
+            <p>One link. Simple way to start.</p>
+          </div>
+          <div className={styles.step}>
+            <span className={styles.stepNumber}>2</span>
+            <h3>Take breaks outside</h3>
+            <p>Each 5–10 minutes in daylight.</p>
+          </div>
+          <div className={styles.step}>
+            <span className={styles.stepNumber}>3</span>
+            <h3>Watch the team progress</h3>
+            <p>Every minute lifts the team.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.app}>
+        <div className={styles.appRow}>
+          <div className={styles.appText}>
+            <h3>Follow the team bar</h3>
+            <p>Every minute you log moves it from grey to golden</p>
+            <h3>Check the leaderboard</h3>
+            <p>See how many minutes each team has collected</p>
+          </div>
+          <Image
+            src="/images/app-home.png"
+            alt="The Home screen of the app"
+            width={360}
+            height={750}
+            quality={100}
+          />
+          <div className={styles.appText}>
+            <h3>Choose a micro-activity</h3>
+            <p>Get your daylight in small breaks</p>
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.cta}>
+        <h2>Daylight is a simple reason to step outside, take a breath and return to your day.</h2>
+        <p>Ready to light up your team?</p>
+        <Button href="/book-a-demo">Book a demo</Button>
       </section>
     </>
   );
