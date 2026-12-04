@@ -26,20 +26,20 @@ export default function Home() {
         />
       </section>
 
-      <section className={styles.stats}>
-        <h2>Small breaks. Simple reasons</h2>
-        <div className={styles.statRow}>
-          <div className={styles.stat}>
-            <p className={styles.bigNumber}>5–10 min</p>
-            <p>per micro-activity</p>
-          </div>
+     <section className={styles.stats}>
+  <h2>Small breaks. Simple reasons</h2>
+  <div className={styles.statRow}>
+    <div className={styles.stat}>
+      <p className={styles.bigNumber}>5–10 min</p>
+      <p className="bodyStrong">per micro-activity</p>
+    </div>
           <div className={styles.stat}>
             <p className={styles.bigNumber}>1 hour</p>
-            <p>of daylight is recommended in autumn and winter</p>
+            <p className="bodyStrong">of daylight is recommended in autumn and winter</p>
           </div>
           <div className={styles.stat}>
             <p className={styles.bigNumber}>+46 min</p>
-            <p>more sleep at night for office workers with windows</p>
+            <p className="bodyStrong">more sleep at night for office workers with windows</p>
           </div>
         </div>
         <p>Sources: Sundhed.dk 2026, Northwestern Medicine research with 49 people</p>
@@ -60,33 +60,40 @@ export default function Home() {
           </div>
           <div className={styles.step}>
             <span className={styles.stepNumber}>3</span>
-            <h3>Watch the team progress</h3>
+            <h3>See team progress</h3>
             <p>Every minute lifts the team.</p>
           </div>
         </div>
       </section>
 
-      <section className={styles.app}>
-        <div className={styles.appRow}>
-          <div className={styles.appText}>
-            <h3>Follow the team bar</h3>
-            <p>Every minute you log moves it from grey to golden</p>
-            <h3>Check the leaderboard</h3>
-            <p>See how many minutes each team has collected</p>
-          </div>
-          <Image
-            src="/images/app-home.png"
-            alt="The Home screen of the app"
-            width={360}
-            height={750}
-            quality={100}
-          />
-          <div className={styles.appText}>
-            <h3>Choose a micro-activity</h3>
-            <p>Get your daylight in small breaks</p>
-          </div>
-        </div>
-      </section>
+    {/* ===== App ===== */}
+<section className={styles.app}>
+  <div className={styles.appRow}>
+
+    {/* left column: two callouts */}
+    <div className={`${styles.appText} ${styles.left}`}>
+      <div className={`${styles.callout} ${styles.toRight}`}>
+        <h3>Follow the team bar</h3>
+        <p className="bodyStrong">Every minute you log moves it from grey to golden</p>
+      </div>
+      <div className={`${styles.callout} ${styles.toRight}`}>
+        <h3>Check the leaderboard</h3>
+        <p className="bodyStrong">See how many minutes each team has collected</p>
+      </div>
+    </div>
+
+    <Image src="/images/app-home-v2.png" alt="Easymove app: Home screen" width={360} height={750} quality={100} />
+
+    {/* right column: one callout */}
+    <div className={`${styles.appText} ${styles.right}`}>
+      <div className={`${styles.callout} ${styles.toLeft}`}>
+        <h3>Choose a micro-activity</h3>
+        <p className="bodyStrong">Get your daylight in small breaks</p>
+      </div>
+    </div>
+
+  </div>
+</section>
 
       <section className={styles.cta}>
         <h2>Daylight is a simple reason to step outside, take a breath and return to your day.</h2>
