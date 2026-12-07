@@ -110,6 +110,38 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   font-size: 14px;
   font-weight: 600;
 }
+.faq {
+  max-width: 1000px;
+  padding: 72px 96px;
+}
+
+.faq h2 {
+  margin-bottom: 24px;
+}
+
+.discover {
+  padding: 72px 96px;
+  background: var(--white);
+}
+
+.discoverText {
+  max-width: 640px;
+  margin: 24px 0;
+  font-weight: 700;
+}
+
+.link {
+  font-weight: 700;
+  color: var(--night);
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--night);
+  outline-offset: 4px;
+}
+
+
 
 @media (max-width: 900px) {
   .hero { 
@@ -139,4 +171,8 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 
   .phoneImg {
     max-width: 280px; }
+     
+  .faq { padding: 48px 24px; }
+
+  .discover { padding: 48px 24px; }
 }

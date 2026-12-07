@@ -4,6 +4,7 @@ import Button from '@/components/Button';
 import Stat from "@/components/Stat";
 import Benefit from "@/components/Benefit";
 import Image from "next/image";
+import FaqItem from "@/components/FaqItem";
 
 export default function ForCompanies() {
  return (
@@ -88,7 +89,58 @@ export default function ForCompanies() {
     />
     <p className={styles.caption}>Example screen with made-up numbers.</p>
   </div>
+
 </section>
+
+
+<section className={styles.faq}>
+  <h2>FAQ</h2>
+
+  <FaqItem
+    question="How much work is it for us?"
+    answer="Not much. Before the launch, you send us the work email addresses of the people who take part. If you want, you also send your logo and tell us which activities fit your workplace. We add the emails to the app, and your employees get a link by email that opens it. During the campaign, the teams run themselves."
+  />
+  <FaqItem
+    question="How are the minutes counted?"
+    answer="Employees log their own breaks in the app. Each break adds minutes to the team goal."
+  />
+  <FaqItem
+    question="What does it cost?"
+    answer="The price depends on how many employees take part and what you include. Easymove goes through it with you in a demo."
+  />
+  <FaqItem
+    question="Is it a competition?"
+    answer="It is a shared goal. All minutes count towards both the team goal and the company goal, and the Leaderboard shows how the teams are doing."
+  />
+  <FaqItem
+    question="Does it work for several offices and remote work?"
+    answer="Yes. A break can be taken anywhere, so office and remote employees can join the same campaign."
+  />
+  <FaqItem
+    question="How long does the campaign last?"
+    answer="The length is agreed with you before the launch."
+  />
+  <FaqItem
+    question="Do employees have to participate?"
+    answer="Participation is voluntary. Employees can join in at their own pace and contribute whenever they want."
+  />
+</section>
+
+<section className={styles.discover}>
+  <h2>Discover how companies use Easymove</h2>
+  <p className={styles.discoverText}>
+    Read real customer stories and see how Easymove helps companies build healthier workplace habits.
+  </p>
+  <a
+    href="https://www.easymoveapp.com/cases"
+    target="_blank"
+    rel="noopener noreferrer"
+    className={styles.link}
+  >
+    easymoveapp.com <span aria-hidden="true">→</span>
+  </a>
+</section>
+
 
     <CtaBanner
       title="Ready to light up your team?"

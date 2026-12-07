@@ -1,0 +1,32 @@
+.item {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--night);
+}
+
+.question {
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.question::-webkit-details-marker {
+  display: none;
+}
+
+.question::after {
+  content: "+";
+  float: right;
+}
+
+.item[open] .question::after {
+  content: "–";
+}
+
+.question:focus-visible {
+  outline: 2px solid var(--night);
+  outline-offset: 4px;
+}
+
+.answer {
+  margin-top: 12px;
+}

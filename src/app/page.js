@@ -96,25 +96,7 @@ export default function Home() {
   </div>
 </section>
 
-<section className={styles.why}>
-  <h2>Why it is worth it</h2>
 
-  <div className={styles.columns}>
-    <div>
-      <h3 className={styles.columnTitle}>For your company</h3>
-      <Benefit title="One shared goal" text="Bring teams and locations together around a common goal." />
-      <Benefit title="Ready to use" text="Campaign materials and activities are prepared for you." />
-      <Benefit title="Your brand, your campaign" text="Add your company logo and choose activities that fit your workplace." />
-    </div>
-
-    <div>
-      <h3 className={styles.columnTitle}>For your employees</h3>
-      <Benefit title="Short outdoor breaks" text="Take 5-10 minutes outside during the workday." />
-      <Benefit title="Easy to start" text="Simple activities with no complicated setup." />
-      <Benefit title="A shared achievement" text="Everyone can contribute and follow the team's progress." />
-    </div>
-  </div>
-</section>
      <CtaBanner
   title="Daylight is a simple reason to step outside, take a breath and return to your day."
   text="Ready to light up your team?"
