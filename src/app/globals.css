@@ -3,6 +3,10 @@
   --sky: #CFE6F2; --night: #1F2A44; --frost: #7FA8D1;
   --grey: #8C97A8; --white: #FFFFFF;
   --error: #B23A1E; --input-border: #5B6577;
+
+--sun-hover: #FFC94D;
+--sun-pressed: #CFE6F2;
+--disabled: #E5E0D3;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: var(--cream); color: var(--night);

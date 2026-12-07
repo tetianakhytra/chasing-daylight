@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Button from '@/components/Button';
 import styles from './page.module.css';
+import CtaBanner from "@/components/CtaBanner";
 
 export default function Home() {
   return (
@@ -95,11 +96,12 @@ export default function Home() {
   </div>
 </section>
 
-      <section className={styles.cta}>
-        <h2>Daylight is a simple reason to step outside, take a breath and return to your day.</h2>
-        <p>Ready to light up your team?</p>
-        <Button href="/book-a-demo">Book a demo</Button>
-      </section>
+     <CtaBanner
+  title="Daylight is a simple reason to step outside, take a breath and return to your day."
+  text="Ready to light up your team?"
+  buttonLabel="Book a demo"
+  buttonHref="/book-a-demo"
+/>
     </>
   );
 }

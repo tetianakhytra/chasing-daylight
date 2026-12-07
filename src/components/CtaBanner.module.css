@@ -1,0 +1,17 @@
+.banner {
+  padding: 72px 96px;
+  background: var(--night);
+  color: var(--white);
+}
+
+.title {
+  max-width: 800px;
+  margin-bottom: 24px;
+}
+
+.text {
+  margin-bottom: 24px;
+}
+.banner a:focus-visible {
+  outline-color: var(--white);
+}

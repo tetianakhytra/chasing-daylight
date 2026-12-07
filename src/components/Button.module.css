@@ -17,3 +17,40 @@
   border: 2px solid var(--coral);
   color: var(--night);
 }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 28px;
+  border-radius: 999px;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--night);
+  outline-offset: 2px;
+}
+
+.primary {
+  background: var(--sun);
+  color: var(--night);
+}
+
+.primary:hover {
+  background: var(--sun-hover);
+}
+
+.primary:active {
+  background: var(--sky);
+  transform: scale(0.96);
+}
+
+.secondary {
+  border: 2px solid var(--coral);
+  color: var(--night);
+}
