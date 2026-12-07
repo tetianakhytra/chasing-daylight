@@ -9,7 +9,9 @@
   background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 }
 
-.hero h1 {
+.display {
+  font-size: 56px;
+  line-height: 64px;
   margin-bottom: 16px;
 }
 

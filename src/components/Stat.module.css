@@ -1,0 +1,25 @@
+.stat {
+  max-width: 240px;
+}
+
+.number {
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 800;
+}
+
+.number::after {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 3px;
+  background: var(--coral);
+  margin: 8px auto 12px;
+}
+
+@media (max-width: 600px) {
+  .number {
+    font-size: 40px;
+    line-height: 48px;
+  }
+}

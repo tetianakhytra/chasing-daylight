@@ -10,7 +10,7 @@ export default function Home() {
     <>
       <section className={styles.hero}>
         <div>
-          <h1>Make a break part of the workday.</h1>
+          <h1 className="display">Make a break part of the workday.</h1>
           <p className="lead">
             A team campaign in the Easymove app where every minute outside lifts
             the whole team. Easy to start. Easy to run.
