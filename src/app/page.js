@@ -4,16 +4,16 @@ import Image from 'next/image';
 import Button from '@/components/Button';
 import styles from './page.module.css';
 import CtaBanner from "@/components/CtaBanner";
+import Benefit from "@/components/Benefit";
 
 export default function Home() {
   return (
     <>
       <section className={styles.hero}>
         <div>
-          <h1 className="display">Make a break part of the workday.</h1>
+          <h1 className="display">Turn outdoor breaks into a team habit.</h1>
           <p className="lead">
-            A team campaign in the Easymove app where every minute outside lifts
-            the whole team. Easy to start. Easy to run.
+            A team campaign in the Easymove app where employees complete short outdoor tasks and every minute outside contributes to one shared team goal
           </p>
           <Button href="/book-a-demo">Book a demo</Button>
         </div>
@@ -27,24 +27,77 @@ export default function Home() {
         />
       </section>
 
-     <section className={styles.stats}>
-  <h2>Small breaks. Simple reasons</h2>
-  <div className={styles.statRow}>
-    <div className={styles.stat}>
-      <p className={styles.bigNumber}>5-10 min</p>
-      <p className="bodyStrong">per micro-activity</p>
-    </div>
-          <div className={styles.stat}>
-            <p className={styles.bigNumber}>1 hour</p>
-            <p className="bodyStrong">of daylight is recommended in autumn and winter</p>
-          </div>
-          <div className={styles.stat}>
-            <p className={styles.bigNumber}>+46 min</p>
-            <p className="bodyStrong">more sleep at night for office workers with windows</p>
-          </div>
-        </div>
-        <p>Sources: Sundhed.dk 2026, Northwestern Medicine research with 49 people</p>
-      </section>
+  <section className={styles.why}>
+  <div>
+    <h2>Why short breaks?</h2>
+    <p>
+      Small pauses in the working day are easy to start, and research gives
+      some good reasons to make them a habit.
+    </p>
+    <p className={styles.whyNote}>
+      Chasing Daylight helps your team start, and keep going together.
+    </p>
+  </div>
+
+  <div className={styles.whyList}>
+   <Benefit
+  title="A little more energy"
+  text={
+    <>
+      A meta-analysis of short breaks found small gains in energy and less
+      tiredness. It found no clear effect on performance. (
+      <a
+        href="https://pubmed.ncbi.nlm.nih.gov/36044424/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Albulescu et al., 2022
+      </a>
+      )
+    </>
+  }
+/>
+
+<Benefit
+  title="Less sitting, more moving"
+  text={
+    <>
+      WHO guidelines advise adults to limit the time they spend sitting and to
+      replace it with physical activity of any intensity. (
+      <a
+        href="https://www.who.int/publications/i/item/9789240015128"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        WHO, 2020
+      </a>
+      )
+    </>
+  }
+/>
+
+<Benefit
+  title="Better together"
+  text={
+    <>
+      In a review of eight studies, workplace programmes built around shared
+      activities tended to report better employee well-being. The evidence is
+      limited. (
+      <a
+        href="https://pubmed.ncbi.nlm.nih.gov/28813009/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Daniels et al., 2017
+      </a>
+      )
+    </>
+  }
+/>
+  </div>
+
+
+</section>
 
       <section id="how-it-works" className={styles.steps}>
         <h2>Three steps to a lighter day</h2>
@@ -57,18 +110,24 @@ export default function Home() {
           <div className={styles.step}>
             <span className={styles.stepNumber}>2</span>
             <h3>Take breaks outside</h3>
-            <p>Each 5-10 minutes in daylight.</p>
+            <p>Complete short 5–10 minute outdoor challenges.</p>
           </div>
           <div className={styles.step}>
             <span className={styles.stepNumber}>3</span>
             <h3>See team progress</h3>
-            <p>Every minute lifts the team.</p>
+            <p>Watch the shared bar fill up.</p>
           </div>
         </div>
       </section>
 
     {/* ===== App ===== */}
 <section className={styles.app}>
+   <h2>How it works</h2>
+<p className={styles.appIntro}>
+  This is what your employees see in the Easymove app: one team bar, a few
+  small breaks and a leaderboard.
+</p>
+<p className={styles.appNote}>Simple to start, simple to follow.</p>
   <div className={styles.appRow}>
 
     {/* left column: two callouts */}
@@ -79,7 +138,7 @@ export default function Home() {
       </div>
       <div className={`${styles.callout} ${styles.toRight}`}>
         <h3>Check the leaderboard</h3>
-        <p className="bodyStrong">See how many minutes each team has collected</p>
+        <p className="bodyStrong">See how many minutes each team has logged</p>
       </div>
     </div>
 
@@ -89,7 +148,7 @@ export default function Home() {
     <div className={`${styles.appText} ${styles.right}`}>
       <div className={`${styles.callout} ${styles.toLeft}`}>
         <h3>Choose a micro-activity</h3>
-        <p className="bodyStrong">Get your daylight in small breaks</p>
+        <p className="bodyStrong">Pick a short outdoor activity and earn minutes for your team</p>
       </div>
     </div>
 
