@@ -23,12 +23,19 @@
 @media (max-width: 900px) {
   .footer {
     grid-template-columns: 1fr;
-    justify-items: start;
+    justify-items: center;
+    text-align: center;
     gap: 24px;
-    padding: 56px 24px;
+    padding: 40px 24px;
+  }
+
+  .logo {
+    width: 140px;
   }
 
   .contact {
-    justify-self: start;
+    justify-self: center;
+    font-size: 14px;
+    line-height: 20px;
   }
 }

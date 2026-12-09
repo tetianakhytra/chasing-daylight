@@ -158,7 +158,7 @@ export default function Home() {
 
 
      <CtaBanner
-  title="Daylight is a simple reason to step outside, take a breath and return to your day."
+  title="Daylight is a simple reason to step outside, take a breath and return to your day"
   text="Ready to light up your team?"
   buttonLabel="Book a demo"
   buttonHref="/book-a-demo"
