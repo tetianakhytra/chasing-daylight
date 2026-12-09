@@ -1,8 +1,33 @@
-.footer { 
-    display: flex; 
-    justify-content: space-between;
-    padding: 48px 96px;
-    background: var(--cream); 
-    font-size: 16px;
-    line-height: 24px;
+.footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 48px 96px;
+  background: var(--cream);
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--night);
+}
+
+
+.logo {
+  width: 180px;
+  height: auto;
+}
+
+.contact {
+  justify-self: end;
+}
+
+@media (max-width: 900px) {
+  .footer {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    gap: 24px;
+    padding: 40px 24px;
+  }
+
+  .contact {
+    justify-self: start;
+  }
 }

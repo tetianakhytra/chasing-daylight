@@ -18,13 +18,18 @@
     text-decoration: none;
 }
 
-.logo { 
-  display: flex;
-  align-items: center;
-  gap: 12px;
-    font-weight: 700; 
-    text-decoration: none;
+.nav a.active {
+
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
 }
+
+.logoLink {
+  text-decoration: none;
+}
+
 /* ===== Hero ===== */
 .header {
   position: relative; 

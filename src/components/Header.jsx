@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import styles from "./Header.module.css";
-import Image from "next/image";
+import Logo from "./Logo";
 import { usePathname } from "next/navigation";
 
 export default function Header() {
@@ -19,15 +19,9 @@ export default function Header() {
 
   return (
     <header className={styles.header}>
-      <Link href="/" className={styles.logo} onClick={closeMenu}>
-        <Image
-          src="/images/daylight-logo.png"
-          alt=""
-          width={40}
-          height={40}
-        />
-        <span>Chasing Daylight</span>
-      </Link>
+ <Link href="/" className={styles.logoLink} onClick={closeMenu}>
+  <Logo />
+</Link>
 
       {/* burger button*/}
       <button
@@ -66,9 +60,13 @@ export default function Header() {
           About Easymove App
         </a>
 
-        <Link href="/book-a-demo" onClick={closeMenu} className={styles.cta}>
-          Book a demo
-        </Link>
+       <Link
+  href="/book-a-demo"
+  onClick={closeMenu}
+  className={`${styles.cta} ${pathname === "/book-a-demo" ? styles.active : ""}`}
+>
+  Book a demo
+</Link>
       </nav>
     </header>
   );

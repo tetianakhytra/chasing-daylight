@@ -1,0 +1,16 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sun {
+  width: 40px;
+  height: auto;
+}
+
+.name {
+  font-size: 18px;
+  line-height: 32px;
+  font-weight: 700;
+}

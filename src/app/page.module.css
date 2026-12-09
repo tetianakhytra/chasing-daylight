@@ -12,7 +12,8 @@
 .display {
   font-size: 56px;
   line-height: 64px;
-  margin-bottom: 16px;
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
 }
 
 .hero p {
@@ -31,6 +32,12 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 32px;
+    padding: 40px 24px;
+  }
+  .hero p {
+    font-size: 18px;
+    line-height: 28px;
+    text-wrap: balance;
   }
 
   .hero img {
@@ -39,13 +46,6 @@
   }
 }
 
-/* on phones: smaller heading */
-@media (max-width: 600px) {
-  .hero h1 {
-    font-size: 36px;
-    line-height: 44px;
-  }
-}
 
 /* ===== Stats ===== */
 
@@ -83,7 +83,22 @@
   margin: 8px auto 12px;
 }
 
+@media (max-width: 900px) {
+  .stats {
+    padding: 48px 24px;
+  }
 
+  .statRow {
+    gap: 32px;
+    margin: 24px 0 40px;
+  }
+
+  .bigNumber {
+    font-size: 42px;
+    line-height: 48px;
+    font-weight: 800;
+  }
+}
 /* ===== Steps ===== */
 
 .steps {
