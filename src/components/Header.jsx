@@ -5,6 +5,8 @@ import Link from "next/link";
 import styles from "./Header.module.css";
 import Logo from "./Logo";
 import { usePathname } from "next/navigation";
+import Button from "./Button";
+
 
 export default function Header() {
   // true = mobile menu is open
@@ -51,22 +53,19 @@ export default function Header() {
           For companies
         </Link>
 
-        <a
-          href="https://easymoveapp.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={closeMenu}
-        >
-          About Easymove App
-        </a>
-
-       <Link
-  href="/book-a-demo"
+       <a
+  href="https://easymoveapp.com"
+  target="_blank"
+  rel="noopener noreferrer"
   onClick={closeMenu}
-  className={`${styles.cta} ${pathname === "/book-a-demo" ? styles.active : ""}`}
 >
+  About Easymove App <span aria-hidden="true">↗</span>
+</a>
+
+<Button href="/book-a-demo" variant="secondary" onClick={closeMenu}>
   Book a demo
-</Link>
+</Button>
+      
       </nav>
     </header>
   );

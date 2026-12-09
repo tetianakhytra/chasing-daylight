@@ -13,7 +13,8 @@ export default function Home() {
         <div>
           <h1 className="display">Turn outdoor breaks into a team habit.</h1>
           <p className="lead">
-            A team campaign in the Easymove app where employees complete short outdoor tasks and every minute outside contributes to one shared team goal
+            A team campaign in the Easymove app where employees take short outdoor
+  breaks and every minute outside contributes to one shared team goal.
           </p>
           <Button href="/book-a-demo">Book a demo</Button>
         </div>
@@ -29,7 +30,7 @@ export default function Home() {
 
   <section className={styles.why}>
   <div>
-    <h2>Why short breaks?</h2>
+   <h2 className="titleLine">Why short breaks?</h2>
     <p>
       Small pauses in the working day are easy to start, and research gives
       some good reasons to make them a habit.
@@ -99,7 +100,7 @@ export default function Home() {
 
 </section>
 
-      <section id="how-it-works" className={styles.steps}>
+      <section className={styles.steps}>
         <h2>Three steps to a lighter day</h2>
         <div className={styles.stepRow}>
           <div className={styles.step}>
@@ -122,7 +123,7 @@ export default function Home() {
 
     {/* ===== App ===== */}
 <section className={styles.app}>
-   <h2>How it works</h2>
+   <h2 className="titleLine">How it works</h2>
 <p className={styles.appIntro}>
   This is what your employees see in the Easymove app: one team bar, a few
   small breaks and a leaderboard.

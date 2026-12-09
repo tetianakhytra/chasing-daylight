@@ -4,6 +4,7 @@ import { useState } from "react";
 import styles from "./page.module.css";
 import FormField from "@/components/FormField";
 import Button from "@/components/Button";
+import Image from "next/image";
 
 export default function BookADemo() {
   const [status, setStatus] = useState("idle");
@@ -36,6 +37,13 @@ function handleSubmit(event) {
 
   return (
     <section className={styles.page}>
+      <Image
+        src="/images/sun.png"
+        alt=""
+        width={180}
+        height={180}
+        className={styles.sun}
+      />
       <h1>Book a demo</h1>
 
       {status === "sent" ? (

@@ -21,6 +21,24 @@ h3 { font-size: 24px; line-height: 32px; font-weight: 700; }
 .display{font-size: 56px; line-height:64px; font-weight: 800;}
 a { color: inherit; }
 
+.titleLine::after {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 3px;
+  background: var(--coral);
+  margin: 12px 0 0;
+}
+
+.titleLineCenter::after {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 3px;
+  background: var(--coral);
+  margin: 12px auto 0;
+}
+
 @media (max-width: 600px) {
   body {
     font-size: 16px;

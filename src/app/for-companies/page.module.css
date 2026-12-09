@@ -1,10 +1,11 @@
 .hero {
-padding: 96px;
+padding: 96px 96px 56px;
 background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 }
 .title {
   max-width: 800px;
   margin-bottom: 16px;
+  text-wrap: balance;
 }
 
 .subtitle {
@@ -49,9 +50,9 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 
 
 .results {
-  padding: 72px 96px;
+  padding: 56px 96px;
   text-align: center;
-  background: var(--white);
+  background: var(--sky);
 }
 
 .row {
@@ -60,6 +61,12 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   flex-wrap: wrap;
   gap: 96px;
   margin: 40px 0 32px;
+}
+
+.row + p {
+  margin-top: 32px;
+  font-size: 14px;
+  line-height: 20px;
 }
 
 .why {
@@ -85,8 +92,8 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 96px;
-  align-items: center;
-  padding: 72px 96px;
+   padding: 56px 96px;
+  align-items: start;
   background: var(--white);
 }
 
@@ -101,7 +108,7 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 
 .phoneImg {
   width: 100%;
-  max-width: 340px;
+  max-width: 280px;
   height: auto;
 }
 
@@ -112,7 +119,8 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 }
 .faq {
   max-width: 1000px;
-  padding: 72px 96px;
+   padding: 56px 96px;
+  align-items: start;
 }
 
 .faq h2 {

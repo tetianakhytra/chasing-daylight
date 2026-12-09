@@ -69,7 +69,7 @@ export default function ForCompanies() {
 
 <section className={styles.end}>
   <div>
-    <h2>What you see at the end</h2>
+    <h2 className="titleLine">What you see at the end</h2>
     <p className={styles.intro}>
       When the campaign is over, everyone sees the same result: the total minutes outside and whether the company goal was reached.
     </p>
@@ -94,7 +94,7 @@ export default function ForCompanies() {
 
 
 <section className={styles.faq}>
-  <h2>FAQ</h2>
+  <h2 className="titleLine">FAQ</h2>
 
   <FaqItem
     question="How much work is it for us?"
