@@ -59,7 +59,7 @@ export default function Header() {
   rel="noopener noreferrer"
   onClick={closeMenu}
 >
-  About Easymove App <span aria-hidden="true">↗</span>
+  About Easymove App <span aria-hidden="true">↗&#xFE0E;</span>
 </a>
 
 <Button href="/book-a-demo" variant="secondary" onClick={closeMenu}>
