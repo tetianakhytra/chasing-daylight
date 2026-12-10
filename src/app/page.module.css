@@ -40,6 +40,12 @@
   height: auto;
 }
 
+@media (max-width: 1200px) {
+  .hero {
+    padding: 72px 48px;
+  }
+}
+
 @media (max-width: 900px) {
   .hero {
     flex-direction: column;
@@ -137,6 +143,9 @@
   .hero img {
     max-width: 380px;
   }
+    .why {
+    padding: 72px 48px;
+  }
 } 
 @media (max-width: 900px) {
   .why {
@@ -210,7 +219,12 @@
   line-height: 24px;
 }
 
-/* on small screens the steps stack and the line is hidden */
+@media (max-width: 1200px) {
+  .steps {
+    padding: 72px 48px;
+  }
+}
+
 @media (max-width: 900px) {
   .steps {
     padding: 48px 24px;
@@ -346,27 +360,34 @@
 
 @media (max-width: 1200px) {
   .app {
-    padding: 48px 24px;
+    padding: 72px 48px;
   }
 
-  .appRow {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 32px;
+      .appRow {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: 1fr auto auto auto 1fr;
+    gap: 32px 48px;
   }
 
   .appRow img {
-    order: -1; /* phone comes before the texts */
-    max-width: 280px;
-    align-self: center;
+    grid-column: 1;
+    grid-row: 1 / span 5;
+    max-width: 300px;
   }
 
   .appText {
-    width: 100%;
+    display: contents;
+     width: 100%;
     max-width: none;
     padding: 0;
     gap: 32px;
   }
+
+  .left > :first-child { grid-column: 2; grid-row: 2; }  /* Follow the team bar */
+  .right > .callout    { grid-column: 2; grid-row: 3; }  /* Choose a micro-activity */
+  .left > :last-child  { grid-column: 2; grid-row: 4; }  /* Check the leaderboard */
+
 
   .callout {
     padding-left: 16px;
@@ -381,6 +402,27 @@
   .callout::before,
   .callout::after {
     display: none;
+  }
+}
+@media (max-width: 900px) {
+  .app {
+    padding: 48px 24px;
+  }
+
+  .appRow {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .appRow img {
+    order: -1;
+    max-width: 280px;
+    align-self: center;
+  }
+    .left > :last-child {
+    order: 1;
   }
 }
 
