@@ -11,7 +11,7 @@ export default function Footer() {
       </Link>
 
       <a
-        href="https://..."
+        href="https:www.easymoveapp.com/"
         target="_blank"
         rel="noopener noreferrer"
         className={styles.partnerLink}
