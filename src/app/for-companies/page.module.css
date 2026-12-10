@@ -22,8 +22,13 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   overflow: hidden;
 }
 
+@keyframes fillBar {
+  from { clip-path: inset(0 100% 0 0); }
+  to   { clip-path: inset(0 0 0 0); }
+} 
+
 .fill {
-  width: 60%;
+  width: 100%;
   height: 100%;
   background: linear-gradient(
     90deg,
@@ -32,9 +37,9 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
     var(--sun) 58%,
     var(--coral) 100%
   );
-
-  background-size: calc(100% / 0.6) 100%;
+  animation: fillBar 1.6s ease-out both;
 }
+
 .steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -72,7 +77,20 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 .why {
   padding: 72px 96px;
 }
+ @keyframes statIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
 
+@supports (animation-timeline: view()) {
+  .row > *,
+  .columns > *,
+  .phone {
+    animation: statIn linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 70%;
+  }
+}
 .columns {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -120,7 +138,6 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 .faq {
   max-width: 1000px;
    padding: 56px 96px;
-  align-items: start;
 }
 
 .faq h2 {
@@ -154,6 +171,11 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 @media (max-width: 900px) {
   .hero { 
     padding: 48px 24px; }
+
+      .title {
+    font-size: 36px;
+    line-height: 44px;
+  }
 
   .steps { 
     grid-template-columns: 1fr; 

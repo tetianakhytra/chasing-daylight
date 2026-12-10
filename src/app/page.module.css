@@ -6,7 +6,16 @@
   justify-content: space-between;
   gap: 48px;
   padding: 72px 96px;
-  background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
+  background: linear-gradient(
+    180deg,
+    #8C97A8 0%,
+    #8C97A8 50%,
+    #CFE6F2 72.5%,
+    #FFF6E5 100%
+  );
+  background-size: 100% 200%;
+  background-position: 0 100%;
+  animation: sunrise 2.4s ease-out both;
 }
 
 .display {
@@ -49,6 +58,10 @@
     align-self: center;
     max-width: 320px;
   }
+    .display {
+    font-size: 40px;
+    line-height: 48px;
+  }
 }
 
 
@@ -83,6 +96,13 @@
   gap: 16px;
 }
 
+.whyList p:first-child {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
 .whyList > div {
   background: var(--cream);
   border-radius: 16px;
@@ -95,6 +115,7 @@
   line-height: 28px;
   margin-bottom: 8px;
 }
+
 
 /* card text: this rule comes after .why p, so it wins */
 .whyList p {
@@ -233,7 +254,7 @@
   width: 100%;
   max-width: 300px;
   height: auto;
-    filter: drop-shadow(0 20px 40px rgba(31, 42, 68, 0.15));;
+    filter: drop-shadow(0 20px 40px rgba(31, 42, 68, 0.15));
 }
 
 .appText {
@@ -265,7 +286,7 @@
 }
 
 .callout p{
-  font-weight: 500px;
+  font-weight: 500;
 }
 
 /* the coral line */
@@ -350,5 +371,26 @@
   .callout::before,
   .callout::after {
     display: none;
+  }
+}
+
+/* ===== Animations ===== */
+
+@keyframes sunrise {
+  from { background-position: 0 0; }
+}
+
+@keyframes rise {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@supports (animation-timeline: view()) {
+  .whyList > div,
+  .callout,
+  .appRow img {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 70%;
   }
 }

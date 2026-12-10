@@ -1,18 +1,34 @@
 import Image from "next/image";
 import styles from "./Footer.module.css";
-import Logo from "./Logo"
+import Logo from "./Logo";
+import Link from "next/link";
 
 export default function Footer() {
   return (
     <footer className={styles.footer}>
-     <Logo />
+      <Link href="/" className={styles.homeLink}>
+        <Logo />
+      </Link>
 
-      <Image src="/images/easymove-logo.svg" alt="Easymove" width={240} height={48} className={styles.logo} />
+      <a
+        href="https://..."
+        target="_blank"
+        rel="noopener noreferrer"
+        className={styles.partnerLink}
+      >
+        <Image
+          src="/images/easymove-logo.svg"
+          alt="Easymove"
+          width={240}
+          height={48}
+          className={styles.logo}
+        />
+      </a>
 
       <p className={styles.contact}>
         Student project by<br />
         Tetiana Khytra, EK<br />
-        tekh001@stud.ek.dk
+        <a href="mailto:tekh001@stud.ek.dk">tekh001@stud.ek.dk</a>
       </p>
     </footer>
   );

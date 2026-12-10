@@ -21,6 +21,7 @@
   line-height: 24px;
   font-weight: 700;
   text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .button:focus-visible {
@@ -35,6 +36,7 @@
 
 .primary:hover {
   background: var(--sun-hover);
+  transform: translateY(-1px);
 }
 
 .primary:active {
@@ -45,6 +47,15 @@
 .secondary {
   border: 2px solid var(--coral);
   color: var(--night);
+}
+
+.secondary:hover {
+  background: rgba(242, 120, 75, 0.10);
+  transform: translateY(-1px);
+}
+
+.secondary:active {
+  transform: scale(0.96);
 }
 @media (max-width: 600px) {
   .button {

@@ -20,6 +20,24 @@
   justify-self: end;
 }
 
+.homeLink,
+.partnerLink {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.contact a {
+  color: var(--night);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer a:focus-visible {
+  outline: 2px solid var(--night);
+  outline-offset: 4px;
+}
+
 @media (max-width: 900px) {
   .footer {
     grid-template-columns: 1fr;
