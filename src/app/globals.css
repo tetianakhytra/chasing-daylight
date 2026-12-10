@@ -70,3 +70,24 @@ a { color: inherit; }
     line-height: 48px;
   }
 }
+@media (max-width: 1200px) {
+  .display {
+    font-size: 44px;
+    line-height: 52px;
+  }
+}
+
+@media (max-width: 900px) {
+  .display {
+    font-size: 40px;
+    line-height: 48px;
+     text-wrap: balance;
+  }
+}
+
+@media (max-width: 600px) {
+  .display {
+    font-size: 36px;
+    line-height: 44px;
+  }
+}

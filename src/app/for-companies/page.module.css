@@ -64,7 +64,7 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 96px;
+  gap:  40px 96px;
   margin: 40px 0 32px;
 }
 
@@ -77,6 +77,7 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 .why {
   padding: 72px 96px;
 }
+
  @keyframes statIn {
   from { opacity: 0; }
   to   { opacity: 1; }
@@ -197,7 +198,11 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 
   .columns {
     grid-template-columns: 1fr;
-    gap: 48px; }
+    gap: 32px; }
+
+    .columns > * > :last-child {
+    margin-bottom: 0;
+  }
 
   .results {
     padding: 48px 24px; }
@@ -216,4 +221,9 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   .faq { padding: 48px 24px; }
 
   .discover { padding: 48px 24px; }
+
+    .title {
+    font-size: 40px;
+    line-height: 48px;
+  }
 }
