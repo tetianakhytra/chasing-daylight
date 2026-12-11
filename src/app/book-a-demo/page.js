@@ -11,13 +11,14 @@ export default function BookADemo() {
   const [errorText, setErrorText] = useState("");
 
     {/* made with help of AI (error name in the field) */}
-function handleSubmit(event) {
+async function handleSubmit(event) {
   event.preventDefault();
 
   const data = new FormData(event.target);
   const name = data.get("name").trim();
   const email = data.get("email").trim();
   const company = data.get("company").trim();
+  const message = data.get("message").trim();
 
   const missing = [];
   if (!name) missing.push("name");
@@ -31,7 +32,19 @@ function handleSubmit(event) {
     setErrorText("Enter a work email, for example name@company.com");
     setStatus("error");
   } else {
-    setStatus("sent");
+    setStatus("sending");
+    try {
+      const response = await fetch("/api/demo", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, company, message }),
+      });
+      if (!response.ok) throw new Error("Request failed");
+      setStatus("sent");
+    } catch {
+      setErrorText("Something went wrong. Please try again.");
+      setStatus("error");
+    }
   }
 }
 
@@ -80,7 +93,7 @@ function handleSubmit(event) {
               className={styles.textarea}
             ></textarea>
 
-            <button type="submit" className={styles.submit}>Send request</button>
+           <button type="submit" className={styles.submit} disabled={status === "sending"}>Send request</button>
           </form>
 
           <p className={styles.note}>
