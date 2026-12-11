@@ -5,6 +5,7 @@ import Stat from "@/components/Stat";
 import Benefit from "@/components/Benefit";
 import Image from "next/image";
 import FaqItem from "@/components/FaqItem";
+import EasymoveLink from "@/components/EasymoveLink";
 
 export default function ForCompanies() {
  return (
@@ -126,20 +127,11 @@ export default function ForCompanies() {
   />
 </section>
 
-<section className={styles.discover}>
-  <h2>Discover how companies use Easymove</h2>
-  <p className={styles.discoverText}>
-    Read real customer stories and see how Easymove helps companies build healthier workplace habits.
-  </p>
-  <a
-    href="https://www.easymoveapp.com/cases"
-    target="_blank"
-    rel="noopener noreferrer"
-    className={styles.link}
-  >
-    easymoveapp.com <span aria-hidden="true">→</span>
-  </a>
-</section>
+<EasymoveLink
+  title="Discover how companies use Easymove"
+  text="Read customer stories from companies that use Easymove."
+  linkText="Visit the Easymove website"
+/>
 
 
     <CtaBanner

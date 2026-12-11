@@ -37,36 +37,20 @@ export default function Header() {
       </button>
 
       <nav className={`${styles.nav} ${open ? styles.open : ""}`}>
-        <Link
-          href="/"
-          onClick={closeMenu}
-          className={pathname === "/" ? styles.active : ""}
-        >
-          Home
-        </Link>
+  <div className={styles.links}>
+    <Link href="/" onClick={closeMenu} className={pathname === "/" ? styles.active : ""}>
+      Home
+    </Link>
 
-        <Link
-          href="/for-companies"
-          onClick={closeMenu}
-          className={pathname === "/for-companies" ? styles.active : ""}
-        >
-          For companies
-        </Link>
+    <Link href="/for-companies" onClick={closeMenu} className={pathname === "/for-companies" ? styles.active : ""}>
+      For companies
+    </Link>
+  </div>
 
-       <a
-  href="https://easymoveapp.com"
-  target="_blank"
-  rel="noopener noreferrer"
-  onClick={closeMenu}
->
-  About Easymove App <span aria-hidden="true">↗&#xFE0E;</span>
-</a>
-
-<Button href="/book-a-demo" variant="secondary" onClick={closeMenu}>
-  Book a demo
-</Button>
-      
-      </nav>
+  <Button href="/book-a-demo" variant="secondary" onClick={closeMenu}>
+    Book a demo
+  </Button>
+</nav>
     </header>
   );
 }

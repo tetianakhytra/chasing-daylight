@@ -1,0 +1,38 @@
+.discover {
+  padding: 72px 96px;
+}
+
+.white {
+  background: var(--white);
+}
+
+.sky {
+  background: var(--sky);
+}
+
+.cream {
+  background: var(--cream);
+}
+
+.text {
+  max-width: 640px;
+  margin: 24px 0;
+  font-weight: 700;
+}
+
+.link {
+  font-weight: 700;
+  color: var(--night);
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--night);
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .discover {
+    padding: 48px 24px;
+  }
+}

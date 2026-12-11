@@ -5,6 +5,7 @@ import Button from '@/components/Button';
 import styles from './page.module.css';
 import CtaBanner from "@/components/CtaBanner";
 import Benefit from "@/components/Benefit";
+import EasymoveLink from "@/components/EasymoveLink";
 
 export default function Home() {
   return (
@@ -154,8 +155,15 @@ export default function Home() {
     </div>
 
   </div>
+  
 </section>
 
+<EasymoveLink
+  title="Meet Easymove"
+  text="Want to see more of the app behind Chasing Daylight? Learn about Easymove on its own website."
+  linkText="Visit the Easymove website"
+  tone="sky"
+/>
 
      <CtaBanner
   title="Daylight is a simple reason to step outside, take a breath and return to your day"
