@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ['latin'], weight: ['500', '600', '700', '800'] }
 
 export const metadata = {
   title: 'Chasing Daylight – Easymove',
-  description: 'A short teambuilduing campaign for the darkest months',
+  description: 'A team campaign in the Easymove app where employees take short outdoor breaks',
 };
 
 export default function RootLayout({ children }) {
