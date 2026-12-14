@@ -32,10 +32,10 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   height: 100%;
   background: linear-gradient(
     90deg,
-    var(--grey) 0%,
-    var(--sky) 4%,
-    var(--sun) 58%,
-    var(--coral) 100%
+    #E2F0F8 0%,
+    #FFE9BF 16%,
+    #FBC962 53%,
+    #FF8558 100%
   );
   animation: fillBar 1.6s ease-out both;
 }
@@ -79,18 +79,37 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 }
 
  @keyframes statIn {
-  from { opacity: 0; }
-  to   { opacity: 1; }
+  from {
+    opacity: 0;
+    transform: translateY(48px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @supports (animation-timeline: view()) {
   .row > *,
   .columns > *,
   .phone {
-    animation: statIn linear both;
+    animation: statIn ease-out both;
     animation-timeline: view();
-    animation-range: entry 0% entry 70%;
+    animation-range: entry 10% cover 30%;
   }
+
+  .row > *:nth-child(2),
+  .columns > *:nth-child(2) { animation-range: entry 20% cover 35%; }
+
+  .row > *:nth-child(3),
+  .columns > *:nth-child(3) { animation-range: entry 30% cover 40%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row > *,
+  .columns > *,
+  .phone { animation: none; }
+
 }
 .columns {
   display: grid;
@@ -110,9 +129,10 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
 .end {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 96px;
-   padding: 56px 96px;
-  align-items: start;
+  justify-content: center;
+  gap: 80px;
+  padding: 56px 96px;
+  align-items: center;
   background: var(--white);
 }
 
@@ -131,11 +151,6 @@ background: linear-gradient(180deg, #8C97A8 0%, #CFE6F2 45%, #FFF6E5 100%);
   height: auto;
 }
 
-.caption {
-  margin-top: 16px;
-  font-size: 14px;
-  font-weight: 600;
-}
 .faq {
   max-width: 1000px;
    padding: 56px 96px;

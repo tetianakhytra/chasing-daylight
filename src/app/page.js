@@ -15,12 +15,12 @@ export default function Home() {
           <h1 className="display">Turn outdoor breaks into a team habit.</h1>
           <p className="lead">
             A team campaign in the Easymove app where employees take short outdoor
-  breaks and every minute outside contributes to one shared team goal.
+  breaks and every minute outside contributes to one shared company goal.
           </p>
           <Button href="/book-a-demo">Book a demo</Button>
         </div>
         <Image
-          src="/images/hero-phone.png"
+          src="/images/home_app_screen.png"
           alt="The Chasing Daylight home screen in the Easymove app"
           width={460}
           height={549}
@@ -144,7 +144,7 @@ export default function Home() {
       </div>
     </div>
 
-    <Image src="/images/app-home-v2.png" alt="Easymove app: Home screen" width={360} height={750} quality={100} />
+    <Image src="/images/app_home.png" alt="Easymove app: Home screen" width={360} height={750} quality={100} />
 
     {/* right column: one callout */}
     <div className={`${styles.appText} ${styles.right}`}>

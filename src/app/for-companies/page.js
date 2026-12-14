@@ -61,7 +61,7 @@ export default function ForCompanies() {
 
     <div>
       <h3 className={styles.columnTitle}>For your employees</h3>
-      <Benefit title="Short outdoor breaks" text="Take 5–10 minutes outside during the workday." />
+      <Benefit title="Short outdoor breaks" text="Less sitting. More moving. More energy." />
       <Benefit title="Easy to start" text="Simple activities with no complicated setup." />
       <Benefit title="A shared achievement" text="Everyone can contribute and follow the team's progress." />
     </div>
@@ -70,25 +70,24 @@ export default function ForCompanies() {
 
 <section className={styles.end}>
   <div>
-    <h2 className="titleLine">What you see at the end</h2>
+    <h2 className="titleLine">See the impact of your campaign</h2>
     <p className={styles.intro}>
-      When the campaign is over, everyone sees the same result: the total minutes outside and whether the company goal was reached.
+      At the end of the campaign, everyone gets a clear overview of the results: the total time spent outdoors, whether the company goal was reached, and how each team performed.
     </p>
 
-    <Benefit title="One number for the company" text="All minutes from all teams, added together" />
-    <Benefit title="The goal, reached or not" text="A clear answer you can share with your employees" />
-    <Benefit title="A ranking of the teams" text="Everyone can see how their team did" />
+    <Benefit title="One combined company result" text="All outdoor minutes from participating teams added together." />
+    <Benefit title="A clear goal achievement" text="See whether your company reached its target." />
+    <Benefit title="A ranking of the teams" text="Everyone can see how their team performed and compare results with others." />
   </div>
 
   <div className={styles.phone}>
     <Image
-      src="/images/companies-result.png"
+      src="/images/finish.png"
       alt="Example result screen of the app: Campaign complete, 605 minutes outside together, and a list of three teams with their minutes."
       width={342}
       height={741}
       className={styles.phoneImg}
     />
-    <p className={styles.caption}>Example screen with made-up numbers.</p>
   </div>
 
 </section>

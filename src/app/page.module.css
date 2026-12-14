@@ -26,9 +26,10 @@
 }
 
 .hero p {
-  max-width: 560px;
+  max-width: 820px;
   margin-bottom: 32px;
 }
+
 
 .hero h1 + p {
   margin-top: 24px;
@@ -262,7 +263,7 @@
 
 .appNote {
   text-align: left;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 20px;
   margin-bottom: 40px;
 }
@@ -291,12 +292,16 @@
 /* left: first callout at the top (bar), second at the bottom (menu) */
 .left {
   justify-content: space-between;
-  padding: 120px 0 5px;
+  padding: 145px 0 0;
+}
+
+.left .callout:last-child {
+margin-bottom: -20px;
 }
 
 /* right */
 .right {
-  padding: 250px 0 67px;
+  padding: 280px 0 67px;
 }
 
 .callout {
@@ -357,7 +362,6 @@
 .toLeft p {
   margin-left: 16px;
 }
-
 
 @media (max-width: 1200px) {
   .app {
@@ -434,16 +438,33 @@
 }
 
 @keyframes rise {
-  from { opacity: 0; }
-  to   { opacity: 1; }
+  from {
+    opacity: 0;
+    transform: translateY(48px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @supports (animation-timeline: view()) {
   .whyList > div,
   .callout,
   .appRow img {
-    animation: rise linear both;
+    animation: rise ease-out both;
     animation-timeline: view();
-    animation-range: entry 0% entry 70%;
+    animation-range: entry 10% cover 30%;
   }
+
+  /* пункты списка появляются по очереди */
+  .whyList > div:nth-child(2) { animation-range: entry 20% cover 35%; }
+  .whyList > div:nth-child(3) { animation-range: entry 30% cover 40%; }
+  .whyList > div:nth-child(4) { animation-range: entry 40% cover 45%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whyList > div,
+  .callout,
+  .appRow img { animation: none; }
 }
