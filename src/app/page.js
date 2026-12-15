@@ -20,7 +20,7 @@ export default function Home() {
           <Button href="/book-a-demo">Book a demo</Button>
         </div>
         <Image
-          src="/images/home_app_screen.png"
+          src="/images/heo_img.png"
           alt="The Chasing Daylight home screen in the Easymove app"
           width={460}
           height={549}
@@ -158,11 +158,33 @@ export default function Home() {
   
 </section>
 
+<section className={styles.gets}>
+  <h2 className="titleLine">What your company gets</h2>
+  <div className={`${styles.whyList} ${styles.getsGrid}`}>
+    <Benefit
+      title="An onboarding package"
+      text="Information for both management and employees."
+    />
+    <Benefit
+      title="One shared goal"
+      text="All teams work towards the same number of minutes."
+    />
+    <Benefit
+      title="Activities that fit"
+      text="Adapted to the culture and needs of your company."
+    />
+    <Benefit
+      title="Results you can follow"
+      text="See the progress and how the teams are doing."
+    />
+  </div>
+</section>
+
 <EasymoveLink
   title="Meet Easymove"
   text="Want to see more of the app behind Chasing Daylight? Learn about Easymove on its own website."
   linkText="Visit the Easymove website"
-  tone="sky"
+  tone="white"
 />
 
      <CtaBanner

@@ -363,6 +363,38 @@ margin-bottom: -20px;
   margin-left: 16px;
 }
 
+
+/* ===== What company gets ===== */
+
+.gets {
+  composes: app;
+  background-color: var(--cream);
+}
+
+.getsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+  text-align: left;
+  width: 100%;
+  max-width: none;
+}
+
+.gets .getsGrid > * {
+  background: #fff;
+}
+
+
+
+
+@media (max-width: 700px) {
+  .getsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 @media (max-width: 1200px) {
   .app {
     padding: 72px 48px;
