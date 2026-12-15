@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chasing Daylight – website for companies
 
-## Getting Started
+Exam project for Running26 / Easymove.
+A three-page website that explains the team campaign "Chasing Daylight" to the people who decide whether a company buys it (HR, internal communication, working environment).
 
-First, run the development server:
+- Live site: https://chasing-daylight.vercel.app
+- Figma: https://www.figma.com/design/28iHbWw4ArwFktaXWgeMNu/Chasing-Daylight?node-id=2003-56&t=EbP1VCZi35sS6s0a-1
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Pages
+
+| Route | File | What it does |
+|---|---|---|
+| `/` | `src/app/page.js` | Home: hero, "Why short breaks?", three steps, app walkthrough |
+| `/for-companies` | `src/app/for-companies/page.js` | What a company gets, how a campaign runs, FAQ |
+| `/book-a-demo` | `src/app/book-a-demo/page.js` | Form that sends data to the API route |
+| `/api/demo` | `src/app/api/demo/route.js` | Server-side validation of the form (POST). Stores nothing |
+
+
+## Project structure
+```
+src/
+  app/
+    layout.js              shared layout (Header, Footer)
+    globals.css            typography and colours
+    page.js                Home
+    for-companies/         For companies
+    book-a-demo/           Book a demo (form)
+    api/demo/route.js      API route for the form
+  components/              reusable components and their CSS Modules
+public/images/             images (sun, logos, app screens)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- Next.js (App Router) and React
+- CSS Modules for components, one global CSS file for typography and colours
+- `next/image` for images
+- Deployed on Vercel from the `main` branch
+- Tested with Chrome DevTools (responsive view) and Lighthouse
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Components
 
-## Learn More
+Reusable components are in `src/components`, each with its own CSS Module (`Name.module.css`):
 
-To learn more about Next.js, take a look at the following resources:
+- `Header`, `Footer` - navigation and footer on every page
+- `Button` - one button style (minimum height 44 px)
+- `FormField` - label + input + error message
+- `CtaBanner` - call-to-action section
+- `Benefit` - card with title and text; `Benefits` - the group of benefit cards
+- `FaqItem` - one question and answer in the FAQ
+- `Stat` - one number with a label
+- `Logo` - the Chasing Daylight logo
+- `EasymoveLink` - section that links to the Easymove website. The `tone` prop chooses the background colour, so the same component fits after a white section and after a beige section
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## The form (`/book-a-demo`)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. The browser check is written by hand (`noValidate` turns off the browser's own messages). It checks that required fields are filled and that the e-mail contains `@`. One error message with `role="alert"` lists what is missing.
+2. The page sends the data with `fetch` (POST) to `/api/demo`.
+3. The server checks the fields again and limits the text length.
+4. The server answers `ok` or an error (status 400). The page keeps one `status` value (`idle`, `error`, `sending`, `sent`) and shows the form, an error message or a thank-you message. The send button is disabled while sending.
 
-## Deploy on Vercel
+The data is not stored and not forwarded. The API route can later be connected to e-mail or a CRM.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Animations
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All animations are CSS (no JavaScript):
+
+- Hero background changes from grey to light
+- The progress bar on For companies fills from grey to yellow
+- Cards and steps fade in when they come into view (`animation-timeline: view()` inside an `@supports` block, so browsers without support simply show the content)
+
+## Accessibility
+
+- Text contrast checked with Lighthouse
+- Buttons and form fields at least 44 px high
+- Visible focus outline for keyboard use
+- Empty `alt` text for decorative images fx Sun on Book a demo page
+- Visible labels on all form fields
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000. The site doesnt need API keys.
+
+## Content and sources
+
+The section "Why short breaks?" only states what its sources say (Albulescu et al. 2022; WHO 2020; Daniels et al. 2017). Numbers from earlier campaigns on "For companies" come from Running26.
