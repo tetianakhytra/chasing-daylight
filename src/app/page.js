@@ -20,7 +20,7 @@ export default function Home() {
           <Button href="/book-a-demo">Book a demo</Button>
         </div>
         <Image
-          src="/images/heo_img.png"
+          src="/images/hero_image.png"
           alt="The Chasing Daylight home screen in the Easymove app"
           width={460}
           height={549}
