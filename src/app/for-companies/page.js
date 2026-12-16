@@ -82,12 +82,12 @@ export default function ForCompanies() {
 
   <div className={styles.phone}>
     <Image
-      src="/images/last-screen.png"
+      src="/images/result-screen.png"
       alt="Example result screen of the app: Campaign complete, 605 minutes outside together, and a list of three teams with their minutes."
       width={342}
       height={741}
       className={styles.phoneImg}
-    />
+    />npm run Discover
   </div>
 
 </section>
