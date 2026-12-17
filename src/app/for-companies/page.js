@@ -87,7 +87,7 @@ export default function ForCompanies() {
       width={342}
       height={741}
       className={styles.phoneImg}
-    />npm run Discover
+    />
   </div>
 
 </section>
